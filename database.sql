@@ -1,3 +1,15 @@
+CREATE TABLE episodes (
+    id int UNIQUE AUTO_INCREMENT,
+    episode_number varchar(10) NOT NULL UNIQUE,
+    title varchar(200) NOT NULL,
+    description text,
+    audio_url varchar(500) NOT NULL,
+    duration int,
+    track_listing text,
+    created_at timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY(id)
+);
+
 CREATE TABLE users (
     id int UNIQUE AUTO_INCREMENT,
     name varchar(40) NOT NULL,
@@ -122,3 +134,19 @@ INSERT INTO replies (userid, post_id, create_time, likecount, content_id) VALUES
 INSERT INTO reply_likes (userid, replyid) VALUES (1, 1);
 
 INSERT INTO post_likes (userid, postid) VALUES (1, 1);
+
+-- episodes for music programming
+INSERT INTO episodes (episode_number, title, description, audio_url, duration, track_listing) VALUES
+('01', 'datassette', 'A series of mixes intended for listening while programming to focus the brain and inspire the mind.', 'https://datashat.net/music_for_programming_1-datassette.mp3', 3607, 'Datassette - Skogens Djur
+Autechre - Eutow
+Ochre - Lines of Sight
+Secede - Leraine
+Kettel - My Dogan'),
+
+('02', 'PINKCOURTESYPHONE', 'Ambient and electronic compositions for focused coding sessions.', 'https://datashat.net/music_for_programming_2-pinkcourtesyphone.mp3', 3541, 'PINKCOURTESYPHONE - Orch5 1957b
+The Humble Bee - The Lightning Tree
+Mountains - Thousand Square'),
+
+('03', 'Datassette', 'More atmospheric soundscapes for deep programming work.', 'https://datashat.net/music_for_programming_3-datassette.mp3', 3422, 'Datassette - Clandestiny
+Proem - Eidetic
+Keith Kenniff - Years');

@@ -1,0 +1,326 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #0a0a0a;
+    color: #00ff00;
+    line-height: 1.6;
+    font-size: 14px;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    margin-bottom: 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00ff00;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+/* Comments */
+.comment {
+    color: #006600;
+    margin: 30px 0 15px 0;
+    font-style: italic;
+}
+
+/* Intro section */
+.intro {
+    margin-bottom: 40px;
+}
+
+.description {
+    color: #00cc00;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.key {
+    background-color: #003300;
+    padding: 2px 8px;
+    border: 1px solid #00ff00;
+    border-radius: 3px;
+    color: #00ff00;
+    font-weight: bold;
+}
+
+/* Player Section */
+.player-section {
+    margin-bottom: 40px;
+}
+
+.player-container {
+    background-color: #001100;
+    border: 1px solid #003300;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.player-container.hidden {
+    display: none;
+}
+
+.player-info {
+    margin-bottom: 20px;
+}
+
+.now-playing {
+    margin-bottom: 8px;
+}
+
+.label {
+    color: #006600;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.player-title {
+    color: #00ff00;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.player-artist {
+    color: #00cc00;
+    font-size: 14px;
+}
+
+.player-controls {
+    margin-bottom: 20px;
+}
+
+.progress-container {
+    margin-bottom: 15px;
+}
+
+.time-display {
+    color: #00cc00;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.separator {
+    margin: 0 5px;
+    color: #006600;
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 8px;
+    background-color: #002200;
+    border: 1px solid #003300;
+    cursor: pointer;
+    position: relative;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #00ff00;
+    width: 0%;
+    transition: width 0.1s linear;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+.control-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.control-btn {
+    background-color: #001a00;
+    color: #00ff00;
+    border: 1px solid #00ff00;
+    padding: 10px 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.2s;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.control-btn:hover {
+    background-color: #00ff00;
+    color: #000000;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.6);
+}
+
+.control-btn:active {
+    transform: scale(0.98);
+}
+
+/* Track Listing */
+.track-listing {
+    margin-top: 20px;
+}
+
+.track-list {
+    color: #00aa00;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+/* Episodes List */
+.episodes-section {
+    margin-bottom: 40px;
+}
+
+.episodes-list {
+    margin-top: 15px;
+}
+
+.episode-item {
+    background-color: #001100;
+    border: 1px solid #003300;
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-radius: 3px;
+}
+
+.episode-item:hover {
+    background-color: #002200;
+    border-color: #00ff00;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+.episode-item.selected {
+    background-color: #003300;
+    border-color: #00ff00;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.4);
+}
+
+.episode-number {
+    color: #00ff00;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.episode-title {
+    color: #00cc00;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.episode-description {
+    color: #00aa00;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.loading {
+    color: #00cc00;
+    text-align: center;
+    padding: 20px;
+    font-style: italic;
+}
+
+/* Keyboard Shortcuts */
+.keyboard-shortcuts {
+    margin-bottom: 40px;
+}
+
+.shortcuts {
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.shortcut {
+    color: #00aa00;
+    font-size: 12px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #003300;
+}
+
+.footer-text {
+    color: #006600;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .control-buttons {
+        flex-direction: column;
+    }
+
+    .control-btn {
+        width: 100%;
+    }
+
+    .shortcuts {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Animations */
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+.blinking {
+    animation: blink 1s infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #001100;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #003300;
+    border: 1px solid #00ff00;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00ff00;
+}

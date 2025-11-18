@@ -1,5 +1,6 @@
 const express = require('express');
 const bodyParser = require('body-parser');
+const path = require('path');
 
 const mountRoutes = require('./routes');
 
@@ -21,10 +22,15 @@ app.use((_, res, next) => {
   next();
 });
 
-app.get('/', (_, resp) => {
-  resp.json({ info: 'Node.js, api' });
-});
+// Serve static files from public directory
+app.use(express.static(path.join(__dirname, 'public')));
 
+// API routes
 mountRoutes(app);
+
+// Serve index.html for root route
+app.get('/', (_, resp) => {
+  resp.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
 
 module.exports = app;
